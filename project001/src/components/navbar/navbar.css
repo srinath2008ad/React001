@@ -1,0 +1,71 @@
+.navbar{
+    display: flex;
+    flex-direction: column;
+}
+.navbar-top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+}
+
+.navbar-bottom{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    background-color: #0559b7;
+    color: white;
+    box-sizing: border-box;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.stores-help{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+}
+
+.account-cart{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+}
+
+.search{
+    display: flex;
+    align-items: center;
+}
+
+.search input{
+    width: 300px;
+    height: 40px;
+    border-radius: 5px;
+    padding-left: 10px;
+    border: 1px solid #ccc;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+    box-sizing: border-box;
+}
+
+.search button{
+    height: 40px;
+    border: none;
+    background-color: #0559b7;
+    color: white;
+    padding: 0 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.logo{
+    font-size: x-large;
+}

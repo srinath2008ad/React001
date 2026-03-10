@@ -1,0 +1,76 @@
+#image{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+}
+
+.products{
+    margin: 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.card{
+    box-sizing: border-box;
+    width: 500px;
+    padding: 20px;
+    border-radius: 20px;
+    height: 400px;
+    border: 1px solid #ccc;
+}
+
+.card:hover{
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+    border: 1px solid #0d70c3;
+    box-shadow: 0px 0px 10px rgba(13, 112, 195, 0.5);
+}
+
+.card:hover #image{
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+.details{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.details h3{
+    font-weight: 400;
+    color: #0d70c3;
+}
+.details p{
+    color: #4e4e4e;
+    font-size: 20px;
+    font-weight: bolder;
+    color: #0d70c3;
+}
+
+.features{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: smaller;
+    height: 100px;
+    background-color: #dee9f5;
+    margin-right: 10vw;
+    margin-left: 10vw;
+    border: 1px solid #bfd4ed;
+    border-radius: 15px;
+}
+.features div{
+    display: flex;
+    gap: 10px;
+}
+.features div svg{
+    color: #0d70c3;
+}
